@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+#bottom {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5));
+}
+
+* {
+  font-family: helvetica neue;
+}
